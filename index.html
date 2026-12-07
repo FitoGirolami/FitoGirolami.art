@@ -58,12 +58,22 @@
       ],
       "affiliation": [
         {
+          "@id": "https://observatorioculturalindependiente.org/#organization"
+        },
+        {
           "@id": "https://lacasadelduende.art/#organization"
         },
         {
           "@id": "https://aldeamagica.art/#attraction"
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://observatorioculturalindependiente.org/#organization",
+      "name": "Observatorio Cultural Independiente",
+      "alternateName": "OCI",
+      "url": "https://observatorioculturalindependiente.org/"
     },
     {
       "@type": "ProfilePage",
@@ -73,17 +83,19 @@
       "mainEntity": {
         "@id": "https://fitogirolami.art/#fito"
       },
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-07",
       "mentions": [
-        {
-          "@id": "https://zenodo.org/records/24616996"
-        },
-        {
-          "@id": "https://zenodo.org/records/24616646"
-        },
-        {
-          "@id": "https://zenodo.org/records/24617150"
-        }
+        { "@id": "https://doi.org/10.5281/zenodo.24718551" },
+        { "@id": "https://doi.org/10.5281/zenodo.24811808" },
+        { "@id": "https://doi.org/10.5281/zenodo.24804686" },
+        { "@id": "https://doi.org/10.5281/zenodo.24852306" },
+        { "@id": "https://doi.org/10.5281/zenodo.15693878" },
+        { "@id": "https://lacasadelduende.art/guia-definitiva-sobre-duendes-volumen-1/#book" },
+        { "@id": "https://duendismocultural.org/#periodical" },
+        { "@id": "https://lacasadelduende.art/#podcast" },
+        { "@id": "https://zenodo.org/records/24616996" },
+        { "@id": "https://zenodo.org/records/24616646" },
+        { "@id": "https://zenodo.org/records/24617150" }
       ]
     },
     {
@@ -91,20 +103,75 @@
       "@id": "https://lacasadelduende.art/#organization",
       "name": "La Casa del Duende",
       "url": "https://lacasadelduende.art/",
+      "foundingDate": "2014",
       "founder": [
-        {
-          "@id": "https://fitogirolami.art/#fito"
-        },
-        {
-          "@id": "https://catalinaluczligeti.art/#person"
-        }
+        { "@id": "https://fitogirolami.art/#fito" },
+        { "@id": "https://catalinaluczligeti.art/#person" }
       ]
     },
     {
       "@type": "Person",
       "@id": "https://catalinaluczligeti.art/#person",
       "name": "Catalina Lucz-Ligeti",
-      "url": "https://catalinaluczligeti.art/"
+      "url": "https://catalinaluczligeti.art/",
+      "sameAs": [
+        "https://catalinaluczligeti.art/"
+      ]
+    },
+    {
+      "@type": "Periodical",
+      "@id": "https://duendismocultural.org/#periodical",
+      "name": "Revista Duendismo Cultural",
+      "issn": "3121-2719",
+      "url": "https://duendismocultural.org/",
+      "publisher": { "@id": "https://observatorioculturalindependiente.org/#organization" }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://doi.org/10.5281/zenodo.15693878",
+      "name": "Duendes y otras hierbas",
+      "isbn": "978-9942-45-645-8",
+      "url": "https://doi.org/10.5281/zenodo.15693878",
+      "author": { "@id": "https://fitogirolami.art/#fito" },
+      "inLanguage": "es"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://lacasadelduende.art/guia-definitiva-sobre-duendes-volumen-1/#book",
+      "name": "La Guía Definitiva sobre Duendes – Volumen 1",
+      "isbn": "978-9942-51-585-8",
+      "url": "https://lacasadelduende.art/guia-definitiva-sobre-duendes-volumen-1/",
+      "sameAs": "https://doi.org/10.5281/zenodo.18673708",
+      "author": [
+        { "@id": "https://fitogirolami.art/#fito" },
+        { "@id": "https://catalinaluczligeti.art/#person" }
+      ],
+      "inLanguage": "es"
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://lacasadelduende.art/#podcast",
+      "name": "Duendes y otras hierbas",
+      "author": { "@id": "https://fitogirolami.art/#fito" },
+      "inLanguage": "es",
+      "url": "https://observatorioculturalindependiente.org/archivo-sonoro.html"
+    },
+    {
+      "@type": "Report",
+      "@id": "https://doi.org/10.5281/zenodo.24852306",
+      "name": "De la creación artística a la emergencia cultural: mitogénesis, iconogénesis, circulación transnacional y trazabilidad intelectual del Duendismo Cultural (2010–2026)",
+      "url": "https://doi.org/10.5281/zenodo.24852306",
+      "identifier": "10.5281/zenodo.24852306",
+      "author": [
+        { "@id": "https://fitogirolami.art/#fito" },
+        { "@id": "https://catalinaluczligeti.art/#person" }
+      ],
+      "inLanguage": "es",
+      "version": "1.0",
+      "citation": [
+        "https://doi.org/10.5281/zenodo.24811808",
+        "https://doi.org/10.5281/zenodo.24804686"
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -167,7 +234,6 @@
     @media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;padding-top:3rem}.portrait{margin:auto;width:185px}.actions,.chips{justify-content:center}.grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}.nav-links{display:none}}
     @media(max-width:560px){.grid,.timeline{grid-template-columns:1fr}.hero h1{font-size:3rem}.site-nav{position:static}}
   </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Report","@id":"https://doi.org/10.5281/zenodo.24852306","name":"De la creación artística a la emergencia cultural: mitogénesis, iconogénesis, circulación transnacional y trazabilidad intelectual del Duendismo Cultural (2010–2026)","url":"https://doi.org/10.5281/zenodo.24852306","identifier":"10.5281/zenodo.24852306","author":[{"@type":"Person","name":"Fito Girolami"},{"@type":"Person","name":"Catalina Lucz-Ligeti"}],"inLanguage":"es","version":"1.0","citation":["https://doi.org/10.5281/zenodo.24811808","https://doi.org/10.5281/zenodo.24804686"]}</script>
 </head>
 <body>
   <nav class="site-nav" aria-label="Navegación principal">
@@ -184,8 +250,8 @@
     <div>
       <div class="eyebrow">Arte · Archivo · Territorio · Cultura independiente</div>
       <h1>Fito Girolami</h1>
-      <p class="lead">Artista, autor, gestor cultural e investigador independiente argentino radicado en Baños de Agua Santa, Ecuador. Junto a Catalina Lucz-Ligeti desarrolla un proceso creativo situado desde 2012; el primer núcleo documental contemporáneo verificable localizado de La Casa del Duende corresponde a 2013.</p>
-      <div class="chips"><span class="chip">Baños de Agua Santa</span><span class="chip">Trayectoria 2012–2026</span><span class="chip">ORCID 0009-0005-0300-2321</span></div>
+      <p class="lead">Artista escultórico, autor, director creativo e investigador cultural independiente nacido en Bahía Blanca, Argentina (1983) y radicado en Baños de Agua Santa, Ecuador. Junto a <a href="https://catalinaluczligeti.art/">Catalina Lucz-Ligeti</a> cofundó La Casa del Duende y La Aldea Mágica Museo de Arte, y dirige el <a href="https://observatorioculturalindependiente.org/">Observatorio Cultural Independiente (OCI)</a>.</p>
+      <div class="chips"><span class="chip">Baños de Agua Santa</span><span class="chip">Trayectoria 2011–2026</span><span class="chip">ORCID 0009-0005-0300-2321</span></div>
       <div class="actions"><a class="button" href="#obra">Conocer la obra</a><a class="button secondary" href="https://orcid.org/0009-0005-0300-2321" target="_blank" rel="noopener noreferrer">Ver ORCID</a><a class="button secondary" href="#contacto">Colaborar</a></div>
     </div>
   </header>
@@ -193,32 +259,32 @@
   <main class="wrap">
     <section id="trayectoria">
       <h2>Trayectoria</h2>
-      <p class="intro">Una práctica sostenida que une oficio artístico, espacios culturales visitables, publicaciones, documentación y producción de conocimiento independiente.</p>
+      <p class="intro">Una práctica sostenida que une creación escultórica, espacios culturales visitables, libros, podcast, producción audiovisual e investigación cultural independiente.</p>
       <div class="timeline">
-        <article class="card"><div class="year">2012–2013</div><p>2012 se conserva como antecedente retrospectivamente documentado; desde 2013 existe documentación contemporánea de La Casa del Duende junto a Catalina Lucz-Ligeti.</p></article>
-        <article class="card"><div class="year">2018</div><p>Apertura de La Aldea Mágica, jardín artístico e instalación inmersiva donde la obra se expande al espacio.</p></article>
-        <article class="card"><div class="year">2025</div><p>Publicación de la <em>Guía definitiva sobre duendes, Vol. 1</em> y consolidación del archivo documental.</p></article>
-        <article class="card"><div class="year">2026</div><p>Expansión del Duendismo Cultural, el Observatorio Cultural Independiente y tres recorridos interpretativos: español, English Audio Guide y Aventura KIDS de nueve estaciones.</p></article>
+        <article class="card"><div class="year">2011–2013</div><p><strong>2011:</strong> primeras esculturas en Comodoro Rivadavia tras iniciar su viaje en 2010 y conocer a Catalina Lucz-Ligeti en Valparaíso. <strong>2012:</strong> primera presencia artística documentada en Baños (<a href="https://doi.org/10.5281/zenodo.22088593" target="_blank" rel="noopener noreferrer"><em>La Hora</em>, 26-03-2012</a>). <strong>2013:</strong> retorno y consolidación territorial en Río Verde y Baños.</p></article>
+        <article class="card"><div class="year">2014–2016</div><p><strong>2014:</strong> primer local comercial y adopción nominal de <em>La Casa del Duende</em>, según reconstrucción testimonial (primera fijación audiovisual verificada en línea: <em>América Vive</em>, Ecuavisa, subida a YouTube el 14-07-2015). <strong>2016:</strong> experiencia escultórica en Acaxochitlán, Hidalgo, México.</p></article>
+        <article class="card"><div class="year">2018–2023</div><p><strong>2018:</strong> creación y dirección artística de <em>La Aldea Mágica Museo de Arte</em> junto a Catalina Lucz-Ligeti (gestión e inversión diferenciadas de Juan Francisco Camacho; inscripción administrativa REMAB 2026). <strong>2020–2023:</strong> <em>Laberinto Mágico</em> en Río Verde (<a href="https://www.lahora.com.ec/tungurahua/Un-laberinto-de-seres-magicos-en-Rio-Verde-20210919-0022.html" target="_blank" rel="noopener noreferrer"><em>La Hora</em>, 2021</a>).</p></article>
+        <article class="card"><div class="year">Desde 2021</div><p>Investigación cultural y evolución intelectual: podcast <em>Duendes y otras hierbas</em>, libros con ISBN, <em>Revista Duendismo Cultural</em> (ISSN 3121-2719), Observatorio Cultural Independiente y el programa <a href="https://observatorioculturalindependiente.org/tungurahua-patrimonio-vivo/">Tungurahua, Patrimonio Vivo 2027–2030</a>.</p></article>
       </div>
     </section>
 
     <section id="obra">
       <h2>Obra y espacios</h2>
-      <p class="intro">La creación se despliega en esculturas, instalaciones, recorridos, libros, sonido y espacios vivos construidos con Catalina Lucz-Ligeti.</p>
+      <p class="intro">La creación artística y la dirección creativa —desarrolladas junto a Catalina Lucz-Ligeti— se diferencian explícitamente de la gestión comercial-turística y de la investigación independiente del OCI.</p>
       <div class="grid">
-        <article class="card"><div class="meta">Casa-taller · 2013</div><h3>La Casa del Duende®</h3><p>Proyecto artístico fundacional, taller, archivo y espacio de encuentro. Su experiencia presencial se visita dentro de La Aldea Mágica, en Calle Oriente, sector Coliseo.</p><p><a href="https://lacasadelduende.art/donde-queda-la-casa-del-duende.html" target="_blank" rel="noopener noreferrer">Consultar ubicación oficial →</a></p></article>
-        <article class="card"><div class="meta">Jardín artístico · 2018</div><h3>La Aldea Mágica</h3><p>Expansión recorrible de La Casa del Duende donde esculturas, vegetación, relato y experiencia familiar dialogan con el territorio.</p><p><a href="https://aldeamagica.art/" target="_blank" rel="noopener noreferrer">Visitar sitio →</a></p></article>
-        <article class="card"><div class="meta">Documento especializado</div><h3>Duende contemporáneo de Baños</h3><p>Página de referencia que diferencia la obra artística contemporánea de las leyendas y mitologías anteriores.</p><p><a href="/autor-del-duende.html">Leer evidencia →</a></p></article>
+        <article class="card"><div class="meta">Creación artística · 2014</div><h3>La Casa del Duende®</h3><p>Proyecto artístico fundacional (primeras esculturas en 2011, presencia en Baños en 2012, retorno en 2013 y primer local con denominación propia en 2014, según reconstrucción testimonial). Su experiencia presencial se visita dentro de La Aldea Mágica.</p><p><a href="https://lacasadelduende.art/donde-queda-la-casa-del-duende.html" target="_blank" rel="noopener noreferrer">Consultar ubicación oficial →</a></p></article>
+        <article class="card"><div class="meta">Museo y jardín artístico · 2018</div><h3>La Aldea Mágica Museo de Arte</h3><p>Jardín escultórico e instalación visitable codirigida artísticamente con Catalina Lucz-Ligeti (inversión y gestión jurídico-administrativa de Juan Francisco Camacho; registro administrativo REMAB 2026, sin carácter de declaratoria patrimonial).</p><p><a href="https://aldeamagica.art/" target="_blank" rel="noopener noreferrer">Visitar sitio →</a></p></article>
+        <article class="card"><div class="meta">Documento especializado</div><h3>Duende contemporáneo de Baños</h3><p>Página de referencia que diferencia la obra artística contemporánea de las tradiciones orales y mitologías anteriores.</p><p><a href="/autor-del-duende.html">Leer evidencia →</a></p></article>
       </div>
     </section>
 
     <section id="investigacion">
-      <h2>Investigación y publicaciones</h2>
-      <p class="intro">Investigación independiente con identificador académico, publicaciones de acceso abierto y una línea crítica sobre cultura, representación y territorio.</p>
+      <h2>Investigación, libros, revista y podcast</h2>
+      <p class="intro">Producción abierta con identificadores verificables (ORCID, DOI, ISBN e ISSN), diferenciando la obra artística de la investigación cultural independiente.</p>
       <div class="grid">
-        <article class="card"><h3>Perfil académico</h3><ul class="list"><li><a href="https://orcid.org/0009-0005-0300-2321" target="_blank" rel="noopener noreferrer">ORCID verificado</a></li><li><a href="https://doi.org/10.5281/zenodo.22103679" target="_blank" rel="noopener noreferrer">Genealogía documental 2012–2026 · DOI Zenodo</a></li><li><a href="https://zenodo.org/records/17822153" target="_blank" rel="noopener noreferrer">Otras publicaciones en Zenodo</a></li><li>Archivo y documentación en OSF y Academia.edu</li></ul></article>
-        <article class="card"><h3>Líneas de investigación</h3><ul class="list"><li>Patrimonio y memoria cultural</li><li>Turismo, territorio y participación</li><li>Tradición inventada e iconografía contemporánea</li><li>Archivo y contraarchivo independiente</li></ul></article>
-        <article class="card"><h3>Publicaciones</h3><p>Libros, ensayos, informes técnicos, audiolibros y expedientes documentales desarrollados como parte de una investigación situada.</p><p><a href="https://orcid.org/0009-0005-0300-2321" target="_blank" rel="noopener noreferrer">Consultar producción →</a></p></article>
+        <article class="card"><h3>Perfil y archivo abierto</h3><ul class="list"><li><a href="https://orcid.org/0009-0005-0300-2321" target="_blank" rel="noopener noreferrer">ORCID 0009-0005-0300-2321</a></li><li><a href="https://doi.org/10.5281/zenodo.24718551" target="_blank" rel="noopener noreferrer">TPV-000: Tungurahua, Patrimonio Vivo · DOI</a></li><li><a href="https://doi.org/10.5281/zenodo.24811808" target="_blank" rel="noopener noreferrer">Producto A: Inventario Maestro (2010–2026) · DOI</a></li><li><a href="https://doi.org/10.5281/zenodo.24804686" target="_blank" rel="noopener noreferrer">Producto B: Modelo AER · DOI</a></li></ul></article>
+        <article class="card"><h3>Libros y Revista (ISBN / ISSN)</h3><ul class="list"><li><a href="https://doi.org/10.5281/zenodo.15693878" target="_blank" rel="noopener noreferrer"><em>Duendes y otras hierbas</em> (ISBN 978-9942-45-645-8)</a></li><li><a href="https://lacasadelduende.art/guia-definitiva-sobre-duendes-volumen-1/" target="_blank" rel="noopener noreferrer"><em>La Guía Definitiva sobre Duendes – Vol. 1</em> (ISBN 978-9942-51-585-8)</a></li><li><a href="https://duendismocultural.org/" target="_blank" rel="noopener noreferrer"><em>Revista Duendismo Cultural</em></a> (<a href="https://portal.issn.org/resource/ISSN/3121-2719" target="_blank" rel="noopener noreferrer">ISSN 3121-2719</a>)</li></ul></article>
+        <article class="card"><h3>Podcast y producción audiovisual</h3><ul class="list"><li>Podcast <em>Duendes y otras hierbas</em> (investigación iniciada en 2021) y <a href="https://observatorioculturalindependiente.org/archivo-sonoro.html" target="_blank" rel="noopener noreferrer">Archivo sonoro OCI</a></li><li>Documental <em>La fiebre de los duendes</em> (<a href="https://www.youtube.com/watch?v=RYH14Tv1KSc" target="_blank" rel="noopener noreferrer">ver tráiler</a>)</li><li>Reportaje <em>América Vive</em> (Ecuavisa; <a href="https://www.youtube.com/watch?v=C7lVU0WaGjU" target="_blank" rel="noopener noreferrer">YouTube 14-07-2015</a>)</li></ul></article>
       </div>
     </section>
 
